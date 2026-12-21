@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Build the image with Go 1.26, as `go.mod` needs at least Go 1.26.0.
 - Docs: Update links.
 
 ## [2.2.0] - 2025-11-20
